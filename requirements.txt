@@ -1,0 +1,17 @@
+# PaddleOCR Dependencies
+paddlepaddle==3.0.0
+paddleocr[all]==3.2.0
+
+# FastAPI and Web Server
+fastapi==0.116.2
+uvicorn[standard]==0.35.0
+python-multipart==0.0.20
+
+# Image Processing
+Pillow>=10.0.0
+numpy>=1.24.0
+opencv-contrib-python==4.10.0.84
+
+# Additional Dependencies
+pydantic>=2.0.0
+typing-extensions>=4.8.0
